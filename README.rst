@@ -110,12 +110,20 @@ alembic-git-revisions_
    never collide on merge and the ``Multiple head revisions are present``
    error stops happening.
 
+orm-lens_
+   Static checks for Alembic revisions, run in CI without a database: flags
+   NOT NULL columns added without a ``server_default``, index builds that
+   block writes and other operations that fail or lock a populated table, and
+   finds N+1 loops in SQLAlchemy code with the ``selectinload`` or
+   ``joinedload`` to add.
+
 sqlalchemy-migrate_
    Inspired by Ruby on Rails' migrations, SQLAlchemy Migrate provides
    a way to deal with database schema changes in SQLAlchemy projects.
 
 .. _Alembic: https://alembic.readthedocs.io/
 .. _alembic-git-revisions: https://github.com/Mergifyio/alembic-git-revisions
+.. _orm-lens: https://github.com/FROWNINGdev/orm-lens
 .. _sqlalchemy-migrate: https://sqlalchemy-migrate.readthedocs.io/
 
 
