@@ -525,6 +525,13 @@ context-async-sqlalchemy_
    The main goal is to provide quick and easy access to a session,
    without worrying about opening or closing it when it’s not necessary.
 
+datatables-backend_
+   Answers DataTables_ server-side requests (paging, sorting, search,
+   SearchBuilder, SearchPanes, ColumnControl) from a SQLAlchemy table, join
+   or subquery, sync or async, and from OpenSearch. Every request is checked
+   against the declared columns before a query runs. Framework-independent,
+   with a FastAPI adapter.
+
 
 .. _Bottle: https://bottlepy.org/
 .. _bottle-sqlalchemy: https://github.com/iurisilvio/bottle-sqlalchemy
@@ -542,6 +549,8 @@ context-async-sqlalchemy_
 .. _Zope: https://www.zope.org/
 .. _zope.sqlalchemy: https://pypi.org/project/zope.sqlalchemy/
 .. _context-async-sqlalchemy: https://github.com/krylosov-aa/context-async-sqlalchemy
+.. _DataTables: https://datatables.net/
+.. _datatables-backend: https://github.com/hniedner/datatables-backend
 
 
 Other
