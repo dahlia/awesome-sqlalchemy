@@ -135,12 +135,19 @@ GINO_
    An asynchronous PostgreSQL dialect for asyncpg_, providing SQLAlchemy
    core support and its own asynchronous ORM interface.
 
+aiospanner_
+   An asyncio dialect for `Google Cloud Spanner`_ (GoogleSQL and
+   PostgreSQL-dialect databases), with a ``Vector`` type and distance
+   functions for Spanner's vector search, and Spanner Graph queries.
+
 .. _Amazon Redshift: https://aws.amazon.com/redshift/
 .. _redshift_sqlalchemy: https://github.com/binarydud/redshift_sqlalchemy
 .. _Sphinx: https://sphinxsearch.com/
 .. _sphinxalchemy: https://sphinxalchemy.readthedocs.io/
 .. _GINO: https://github.com/python-gino/gino
 .. _asyncpg: https://github.com/MagicStack/asyncpg
+.. _aiospanner: https://github.com/dammianhr/aiospanner
+.. _Google Cloud Spanner: https://cloud.google.com/spanner
 
 
 Documentation
